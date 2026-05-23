@@ -1,0 +1,32 @@
+telegram:
+  bot_token: ""          # overridden by TELEGRAM_BOT_TOKEN env var
+  channel_id: ""         # overridden by TELEGRAM_CHANNEL_ID env var
+  admin_id: 0            # overridden by TELEGRAM_ADMIN_ID env var
+
+ai:
+  default_provider: claude   # claude | chatgpt
+  claude:
+    api_key: ""              # overridden by ANTHROPIC_API_KEY env var
+    model: claude-opus-4-7
+    max_tokens: 2048
+  chatgpt:
+    api_key: ""              # overridden by OPENAI_API_KEY env var
+    model: gpt-4o
+    max_tokens: 2048
+
+image:
+  provider: dalle3
+  model: dall-e-3
+  size: "1024x1024"          # 1024x1024 | 1024x1792 | 1792x1024
+  quality: standard          # standard | hd
+  style: vivid               # vivid | natural
+
+scheduling:
+  default_delay_hours: 8     # how long post is scheduled ahead
+  approve_delay_minutes: 5   # delay after admin approves
+  check_interval_minutes: 5  # how often to check for expired pending posts
+
+global_prompt: |
+  Ты — автор постов для Telegram-канала. Пиши в первом лице, живым и искренним языком.
+  Пост должен быть информативным, цепляющим и подходящим для публикации в канале.
+  Длина: 200-400 слов. Не используй хэштеги в начале. Добавь 2-3 релевантных хэштега в конце.

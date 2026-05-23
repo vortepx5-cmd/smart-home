@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+data/*.db
+images/*.png
+images/*.jpg
+images/*.webp
+.DS_Store
+*.egg-info/
+.venv/
+venv/

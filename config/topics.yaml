@@ -1,0 +1,21 @@
+topics:
+  - name: "Технологии"
+    prompt: "Напиши пост о важной новости или тренде в мире технологий, ИИ или стартапов. Объясни почему это важно для обычного человека."
+    image_prompt: "Futuristic technology, AI, digital innovation, clean modern design, professional photography"
+    provider: claude
+    schedule: "0 10 * * 1"   # Every Monday at 10:00
+    enabled: true
+
+  - name: "Мотивация"
+    prompt: "Напиши вдохновляющий пост с практическим советом по продуктивности, развитию или достижению целей."
+    image_prompt: "Inspiring motivation, success, growth mindset, bright optimistic colors, minimalist"
+    provider: chatgpt
+    schedule: "0 9 * * 3"    # Every Wednesday at 09:00
+    enabled: true
+
+  - name: "Советы"
+    prompt: "Поделись полезным лайфхаком или практическим советом, который экономит время или деньги."
+    image_prompt: "Practical tips, light bulb idea, helpful illustration, warm colors"
+    provider: null            # use default provider
+    schedule: "0 11 * * 5"   # Every Friday at 11:00
+    enabled: true
